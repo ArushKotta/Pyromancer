@@ -1,0 +1,25 @@
+# Blender automatically generated files
+*.blend1
+*.blend2
+*.blend@
+*.crash.txt
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project-specific output folders
+Output/
+/Output/
+*.glb
+*.gltf

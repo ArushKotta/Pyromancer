@@ -1,0 +1,6 @@
+# Pyromancer runs directly inside Blender's internal Python environment.
+# No external pip packages are required. 
+# 
+# Prerequisites:
+# - Blender 3.0 or higher
+# - Built-in libraries used: bpy, random, math, os, mathutils
