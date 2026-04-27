@@ -1,5 +1,5 @@
 """
-Fire & Smoke Scene Populator - fire_smoke_populate.py
+Fire & Smoke Scene Populator - Pyromancer.py
 
 Author: Arush Kotta
 Starting Date: April 26th, 2026
